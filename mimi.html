@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mimi babyface | Content Creator, YouTuber & Digital Influencer</title>
+
+<meta name="description" content="Mimi Baby face is a professional content creator, YouTuber, TikToker and streamer open for brand collaborations, adverts and partnerships.">
+
+<meta name="keywords" content="content creator, youtuber, tiktoker, influencer, brand collaboration, digital creator">
+
+<meta name="author" content="Mimi babyface">
+
+<meta name="robots" content="index, follow">
+
+<link rel="canonical" href="https://yourdomain.com/">
+<link rel="stylesheet" href="mimi.css">
+
+<!-- GSAP -->
+<script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+
+<!-- Typed.js -->
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+</head>
+<body>
+
+
+<!-- HEADER -->
+<header>
+  <nav>
+    <div class="logo">Mimi BabyFace</div>
+
+    <div class="nav-links">
+      <a href="file:///C:/Users/PC/Desktop/mimi/mimi.html#">Home</a>
+      <a href="#about">About</a>
+      <a href="#video">Videos</a>
+      <a href="#community">Community</a>
+      <a href="#collaboration">Contact</a>
+    </div>
+
+    <div class="menu-btn" onclick="openNav()">☰</div>
+  </nav>
+</header>
+
+<!-- SIDE NAV -->
+<div class="side-nav" id="sideNav">
+  <div class="close-btn" onclick="closeNav()">✕</div>
+  <a href="file:///C:/Users/PC/Desktop/mimi/mimi.html#" onclick="closeNav()">Home</a>
+  <a href="#about" onclick="closeNav()">About</a>
+  <a href="video" onclick="closeNav()">Videos</a>
+  <a href="#community" onclick="closeNav()">Community</a>
+  <a href="#collaboration" onclick="closeNav()">Contact</a>
+</div>
+
+<!-- HERO -->
+<section class="hero-section">
+  <div class="hero-container">
+
+    <div class="hero-image">
+      <img src="Image/face.jpeg" alt="Creator">
+    </div>
+
+    <div class="hero-content">
+      <h1>Hi, I’m <span>Mimi babyFace</span></h1>
+
+      <p class="typing-text">
+        I’m a <span id="typed-role"></span>
+        <span class="soft-text">
+          creating content that educates, inspires,
+          and connects people around the world.
+        </span>
+      </p>
+
+      <div class="hero-buttons">
+        <a href="www.tiktok.com/@mimi__babyface" class="btn primary">Watch Videos</a>
+        <a href="https://chat.whatsapp.com/IFysMTrL1XnHXOJUYit8N9" class="btn secondary">Join Community</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script>
+/* Header animation */
+gsap.from("header",{y:-70,opacity:0,duration:1});
+
+/* Hero animations */
+gsap.from(".hero-image img",{scale:0,opacity:0,duration:1,ease:"back.out(1.7)"});
+gsap.from(".hero-content h1",{y:60,opacity:0,duration:1,delay:.2});
+gsap.from(".typing-text",{y:40,opacity:0,duration:1,delay:.4});
+gsap.from(".hero-buttons a",{scale:0,stagger:.2,duration:.8,delay:.6});
+
+/* Typed animation */
+new Typed("#typed-role",{
+  strings:[
+    "Content Creator",
+    "YouTuber",
+    "TikToker",
+    "Streamer"
+  ],
+  typeSpeed:60,
+  backSpeed:40,
+  backDelay:1200,
+  loop:true
+});
+
+/* Side nav */
+const sideNav=document.getElementById("sideNav");
+function openNav(){gsap.to(sideNav,{x:0,duration:.6,ease:"power4.out"})}
+function closeNav(){gsap.to(sideNav,{x:"-100%",duration:.6,ease:"power4.in"})}
+</script>
+
+</body>
+</html>
+
+
+<script>
+  const animated = document.querySelectorAll('.animate');
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.style.opacity = 1;
+      entry.target.style.transform = 'translateY(0)';
+    }
+  });
+});
+
+animated.forEach(el => {
+  el.style.opacity = 0;
+  el.style.transform = 'translateY(40px)';
+  el.style.transition = '0.8s ease';
+  observer.observe(el);
+});
+
+</script>
+<script>
+
+// MEDIA CARDS SCROLL ANIMATION
+gsap.utils.toArray(".media-card").forEach((card,i)=>{
+  gsap.from(card,{
+    scrollTrigger:{
+      trigger:card,
+      start:"top 85%",
+    },
+    y:50,
+    opacity:0,
+    duration:1,
+    delay:i*0.2,
+    ease:"power2.out"
+  });
+});
+
+ // About Section Animations
+gsap.utils.toArray(".about-content p, .about-content h2, .about-image img").forEach((el,i)=>{
+  gsap.from(el,{
+    scrollTrigger:{
+      trigger:el,
+      start:"top 85%",
+    },
+    opacity:0,
+    y:50,
+    duration:1,
+    delay:i*0.2,
+    ease:"power2.out"
+  });
+});
+</script>
+<!-- ABOUT ME SECTION -->   
+<section class="about-section" id="about">
+  <div class="about-container">
+
+    <!-- IMAGE -->
+    <div class="about-image">
+      <img src="Image/mimi.jpeg" alt="About Me">
+    </div>
+
+    <!-- CONTENT -->
+    <div class="about-content">
+      <h2>About Me</h2>
+
+      <p>
+        Hello! I’m <strong>Mimi BabyFace</strong>, a passionate content creator dedicated to making a real impact
+        in the digital world. Over the years, I have created engaging content that educates, inspires,
+        and entertains people across platforms like YouTube, TikTok, and Twitch.
+      </p>
+
+      <p>
+        My journey started with a simple goal: to share knowledge and creativity in a way that resonates
+        with people. Today, I focus on storytelling, digital innovation, and producing content that
+        empowers and connects audiences worldwide.
+      </p>
+
+      <p>
+        I believe that great content can inspire change, spark curiosity, and build communities. Whether
+        it’s tutorials, motivational talks, or entertaining streams, my mission is to create value and
+        make learning fun, accessible, and engaging for everyone.
+      </p>
+
+      <p>
+        Beyond content creation, I’m deeply interested in technology, media trends, and community
+        building. I constantly experiment with new ideas, formats, and tools to stay at the forefront
+        of digital creativity. My goal is to make every piece of content memorable and impactful.
+      </p>
+
+      <p>
+        I’m committed to delivering content that not only entertains but also inspires people to take
+        action, learn something new, or see the world from a different perspective. If you’re here,
+        I hope you enjoy the journey, and maybe together we can grow, create, and inspire the world!
+      </p>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- LATEST VIDEOS / MEDIA SECTION -->
+<section class="media-section" id="video">
+  <div class="section-header">
+    <h2>Latest Videos</h2>
+    <p>Check out my recent content from YouTube, TikTok, Instagram and Facebook.</p>
+  </div>
+
+  <div class="media-grid">
+    <div class="media-card">
+        <video class="video" controls>
+    <source class="source" src="Image/funny.mp4" type="video/mp4"/>
+  
+    </video>
+      <h3>Alfa Porki</h3>
+    </div>
+    <div class="media-card">
+        <video class="video" controls>
+    <source class="source" src="Image/ffunny.mp4" type="video/mp4"/>
+  
+    </video>
+      <h3>Do not watch</h3>
+    </div>
+    <div class="media-card">
+        <video class="video" controls>
+    <source class="source" src="Image/alfa.mp4" type="video/mp4"/>
+  
+    </video>
+      <h3>So Funny</h3>
+    </div>
+    <div class="media-card">
+      <video class="video" controls>
+    <source class="source" src="Image/back.mp4" type="video/mp4"/>
+  
+    </video>
+      <h3>Behind the Scenes</h3>
+    </div>
+  </div>
+</section>
+
+
+<section class="why-us-section">
+  <div class="container">
+    <span class="section-tag">My Stats</span>
+    <h2>Trusted by Hundreds, Loved by Many</h2>
+    <p class="intro">
+      Pls follow my pages on all social media platforms.
+    </p>
+
+    <div class="stats-grid">
+      <div class="stat-card reveal">
+        <div class="number" data-target="100">0</div>
+        <p>Youtube suscriber</p>
+      </div>
+
+      <div class="stat-card reveal">
+        <div class="number" data-target="1500">0</div>
+        <p>Tiktok Follower</p>
+      </div>
+
+      <div class="stat-card reveal">
+        <div class="number" data-target="50">0</div>
+        <p>Skit completed</p>
+      </div>
+
+      <div class="stat-card reveal">
+        <div class="number" data-target="11">0</div>
+        <p>Number of country reach</p>
+      </div>
+    </div>
+
+    <div class="why-cta">
+      <a href="https://wa.me/+2348146085768" class="btn primary">Join My skits</a>
+    </div>
+  </div>
+</section>
+<script>
+// Scroll reveal
+const statReveal = document.querySelectorAll('.reveal');
+const observerStats = new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add('show');
+
+      // Counter animation
+      const number = entry.target.querySelector('.number');
+      if(number && !number.classList.contains('counted')){
+        const target = +number.dataset.target;
+        let count = 0;
+        const increment = target / 100; // smooth speed
+        const interval = setInterval(()=>{
+          count += increment;
+          if(count >= target){
+            count = target;
+            clearInterval(interval);
+          }
+          number.textContent = Math.round(count);
+        }, 20);
+        number.classList.add('counted');
+      }
+    }
+  });
+},{threshold:0.3});
+
+statReveal.forEach(card => observerStats.observe(card));
+</script>
+<!-- COMMUNITY & CONTACT SECTION -->
+<section class="community-section" id="community">
+  <div class="community-container">
+
+    <!-- IMAGE -->
+    <div class="community-image">
+      <img src="Image/face.jpeg" alt="Community">
+    </div>
+
+    <!-- CONTENT -->
+    <div class="community-content">
+      <h2>Join the Community</h2>
+
+      <p>
+        Community is at the heart of everything I do. I believe real growth happens
+        when people learn together, support one another, and share ideas freely.
+        This space is built for creators, learners, and dreamers who want to grow.
+      </p>
+
+      <p>
+        By joining the community, you gain access to exclusive content, behind-the-scenes
+        insights, live discussions, and a network of like-minded individuals from around
+        the world.
+      </p>
+
+      <p>
+        Whether you’re just starting out or already on your journey, you’re welcome here.
+        Let’s connect, collaborate, and build something meaningful together.
+      </p>
+
+      <div class="community-buttons">
+        <a href="https://chat.whatsapp.com/IFysMTrL1XnHXOJUYit8N9" class="btn primary">Join the Community</a>
+        <a href="https://wa.me/+2348146085768" class="btn secondary">Contact Me</a>
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+  // COMMUNITY SECTION ANIMATIONS
+gsap.from(".community-image img",{
+  scrollTrigger:{
+    trigger:".community-section",
+    start:"top 80%",
+  },
+  x:-60,
+  opacity:0,
+  duration:1,
+  ease:"power2.out"
+});
+
+gsap.from(".community-content h2, .community-content p, .community-buttons a",{
+  scrollTrigger:{
+    trigger:".community-section",
+    start:"top 80%",
+  },
+  y:50,
+  opacity:0,
+  duration:1,
+  stagger:0.2,
+  ease:"power2.out"
+});
+
+</script>
+<!-- BRAND COLLABORATION SECTION -->
+<section class="collab-section" id="collaboration">
+  <div class="collab-container">
+
+    <h2>Open for Collaborations & Partnerships</h2>
+
+    <p class="collab-intro">
+      I don’t just create content — I build trust, influence decisions,
+      and connect brands with real people.
+    </p>
+
+    <div class="collab-content">
+      <p>
+        Over time, I’ve built a loyal and highly engaged community that values
+        honesty, creativity, and authenticity. Every collaboration I take on
+        is carefully crafted to feel natural, meaningful, and impactful.
+      </p>
+
+      <p>
+        If you’re a brand, startup, or organization looking to reach the right
+        audience through genuine storytelling, I’m ready to work with you.
+        From product promotions to long-term partnerships, I focus on results,
+        not just impressions.
+      </p>
+
+      <p>
+        Let’s create campaigns that inspire trust, spark emotion,
+        and deliver real value — for your brand and for my audience.
+      </p>
+    </div>
+
+    <div class="collab-cta">
+      <a href="https://wa.me/+2348146085768" class="btn primary">Start a Collaboration</a>
+      <a href="https://wa.me/+2348146085768" class="btn secondary">Request Media Kit</a>
+    </div>
+
+  </div>
+</section>
+<script>
+  // COLLABORATION SECTION ANIMATION
+gsap.from(".collab-container h2",{
+  scrollTrigger:{
+    trigger:".collab-section",
+    start:"top 80%",
+  },
+  y:40,
+  opacity:0,
+  duration:1,
+  ease:"power2.out"
+});
+
+gsap.from(".collab-intro",{
+  scrollTrigger:{
+    trigger:".collab-section",
+    start:"top 80%",
+  },
+  y:30,
+  opacity:0,
+  duration:1,
+  delay:0.2,
+  ease:"power2.out"
+});
+
+gsap.from(".collab-content p",{
+  scrollTrigger:{
+    trigger:".collab-section",
+    start:"top 75%",
+  },
+  y:30,
+  opacity:0,
+  duration:1,
+  stagger:0.25,
+  ease:"power2.out"
+});
+
+gsap.from(".collab-cta a",{
+  scrollTrigger:{
+    trigger:".collab-section",
+    start:"top 70%",
+  },
+  scale:0.9,
+  opacity:0,
+  duration:0.8,
+  stagger:0.2,
+  ease:"back.out(1.7)"
+});
+
+</script>
+<!-- FOOTER -->
+<footer class="footer-section">
+  <div class="footer-container">
+
+    <!-- PROFILE -->
+    <div class="footer-profile">
+      <img src="Image/face.jpeg" alt="Creator">
+      <h3>Mimi babyface</h3>
+      <p>Content Creator • YouTuber • Streamer</p>
+    </div>
+
+    <!-- SVG SOCIAL ICONS -->
+    <div class="footer-socials">
+
+      <!-- YouTube -->
+      <a href="https://youtube.com/@mimi_tv-l1n?si=CSXt1E0UqyiUfZcg" aria-label="YouTube">
+        <svg viewBox="0 0 24 24"><path d="M23.5 6.2s-.2-1.6-.8-2.3c-.8-.8-1.6-.8-2-.9C17.9 2.8 12 2.8 12 2.8h0s-5.9 0-8.7.2c-.4 0-1.2.1-2 .9-.6.7-.8 2.3-.8 2.3S0 8.1 0 10v1.9c0 1.9.2 3.8.2 3.8s.2 1.6.8 2.3c.8.8 1.9.8 2.4.9 1.7.2 8.6.2 8.6.2s5.9 0 8.7-.2c.4 0 1.2-.1 2-.9.6-.7.8-2.3.8-2.3s.2-1.9.2-3.8V10c0-1.9-.2-3.8-.2-3.8zM9.5 14.1V7.9l6.3 3.1-6.3 3.1z"/></svg>
+      </a>
+
+      <!-- Facebook -->
+      <a href="https://www.facebook.com/share/1E3Gz4HCdg/?mibextid=wwXIfr" aria-label="Facebook">
+        <svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.5 9.9v-7H8v-3h2.5V9.5c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.7-1.6 1.5V12H16l-.5 3h-2.8v7A10 10 0 0 0 22 12z"/></svg>
+      </a>
+
+      <!-- Instagram -->
+      <a href="https://www.instagram.com/mimibaby_face?igsh=MXRsOWJpZGczNGMydg%3D%3D&utm_source=qr" aria-label="Instagram">
+        <svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5.5A4.5 4.5 0 1 0 16.5 12 4.5 4.5 0 0 0 12 7.5zm6.4-.9a1.1 1.1 0 1 0 1.1 1.1 1.1 1.1 0 0 0-1.1-1.1z"/></svg>
+      </a>
+
+      <!-- TikTok -->
+      <a href="www.tiktok.com/@mimi__babyface" aria-label="TikTok">
+        <svg viewBox="0 0 24 24"><path d="M21 8.3a6.8 6.8 0 0 1-4.1-1.3v7.3a6 6 0 1 1-5.4-6v3.2a2.8 2.8 0 1 0 2.1 2.7V2h3a6.8 6.8 0 0 0 4.4 3.6z"/></svg>
+      </a>
+
+    </div>
+
+    <!-- CREDIT -->
+    <div class="footer-bottom">
+      <p>© 2026 Mimi babyFace. All Rights Reserved.</p>
+      <p class="credit">Designed by <span><a href="https://wa.me/+2347034204906"> Kunle Tech</a></span></p>
+    </div>
+
+  </div>
+</footer>
+<script>
+  gsap.timeline({
+  scrollTrigger:{
+    trigger:".footer-section",
+    start:"top 85%",
+  }
+})
+.from(".footer-profile img",{
+  scale:0,
+  opacity:0,
+  duration:0.8,
+  ease:"back.out(1.8)"
+})
+.from(".footer-profile h3, .footer-profile p",{
+  y:25,
+  opacity:0,
+  duration:0.6,
+  stagger:0.15
+})
+.from(".footer-bottom p",{
+  opacity:0,
+  y:20,
+  duration:0.6,
+  stagger:0.15
+});
+
+</script>
+</body>
+</html>
